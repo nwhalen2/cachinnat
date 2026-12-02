@@ -1,6 +1,6 @@
 <template>
   <div class="text-center">
-    <h5 class="title my-4">every month you can find me at</h5>
+    <h5 class="title my-4">you've won free tickets to any of these shows</h5>
     <div class="d-flex justify-content-center align-items-center gap-4 m-4">
       <!--div class="bg-orange-25 rounded col-6 col-md-4 mx-md-4 p-4 d-flex flex-column gap-2">
         <a 
@@ -24,7 +24,7 @@
           target="_blank">
           <img class="img-fluid" src="../../assets/images/craftedlaughs.jpg" alt="crafted laughs in lake geneva" />
         </a>
-        <div class="mt-auto">crafted laughs in lake geneva - next show 11/24</div>
+        <div class="mt-auto">crafted laughs in lake geneva<br/>next show saturday, jan 9th</div>
       </div>
     </div>
 
