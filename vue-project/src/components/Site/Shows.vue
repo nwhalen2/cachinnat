@@ -54,6 +54,13 @@ export default {
           time: `8:00pm`
         },
 		  {
+          title: `<b>crafted laughs</b><br/>in <b>lake geneva</b>, wi`,
+          free: true,
+          url: `https://www.instagram.com/crafted.laughs/`,
+          date: `01/09/2027`,
+          time: `8:00pm`
+        },
+		  {
           title: `the <b>love below</b> comedy show at <b>beermiscuous</b>`,
           extra: `<i>every third thursday!</i>`,
           free: true,
