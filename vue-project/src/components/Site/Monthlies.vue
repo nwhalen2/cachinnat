@@ -24,7 +24,7 @@
           target="_blank">
           <img class="img-fluid" src="../../assets/images/craftedlaughs.jpg" alt="crafted laughs in lake geneva" />
         </a>
-        <div class="mt-2">crafted laughs in lake geneva<br/>next show saturday, jan 9th</div>
+        <div class="mt-2">crafted laughs<br/>saturday, jan 9th</div>
       </div>
     </div>
     <div class="d-flex justify-content-center align-items-center gap-4 m-4">
