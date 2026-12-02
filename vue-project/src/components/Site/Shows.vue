@@ -58,29 +58,45 @@ export default {
           extra: `<i>every third thursday!</i>`,
           free: true,
           url: `https://www.instagram.com/thelovebelowcomedyshow/`,
+          date: `12/17/2026`,
+          time: `8:00pm`
+        },
+		  {
+          title: `the <b>love below</b> comedy show at <b>beermiscuous</b>`,
+          extra: `<i>every third thursday!</i>`,
+          free: true,
+          url: `https://www.instagram.com/thelovebelowcomedyshow/`,
           date: `11/19/2026`,
           time: `8:00pm`
         },
 		  {
 			  title: `what could go wrong? at <b>laugh factory</b>`,
 			  url: `https://www.laughfactory.com/chicago/date/2027-01-07`,
-			  date: `01/07/2026`,
+			  date: `01/07/2027`,
 			  time: `8:00pm`
+		  },
+		  {
+			  title: `<b>tokyo</b> comedy bar`,
+			  url: `https://fienta.com/last-train-comedy-english-208977`,
+			  date: `12/04/2026`,
+			  time: `9:00pm (JST)`
 		  },
 		  {
 			  title: `schtick at <b>schubas</b>`,
 			  free: true,
-			  date: `12/16/2026`,
+			  date: `12/15/2026`,
 			  time: `8:00pm`
 		  },
 		  {
 			  title: `what could go wrong? at <b>laugh factory</b>`,
+			  extra: `kill tony in chicago`,
 			  url: `https://www.laughfactory.com/chicago/date/2026-12-10`,
 			  date: `12/10/2026`,
 			  time: `8:00pm`
 		  },
 		  {
 			  title: `hosting open mic at <b>color club</b>`,
+			  extra: `<i>canceled</i>`,
 			  free: true,
 			  date: `11/20/2026`,
 			  time: `10:00pm`
@@ -92,7 +108,7 @@ export default {
 			  time: `8:00pm`
 		  },
 		  {
-			  title: `<b>death trap</b> at a comic shop (1632 n milwaukee ave)`,
+			  title: `<b>death trap</b> comedy<br/>1632 n milwaukee ave`,
 			  extra: `comics in a comic shop!`,
 			  free: true,
 			  date: `11/11/2026`,
