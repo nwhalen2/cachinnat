@@ -84,6 +84,18 @@ export default {
 		  },
 		  {
 			  title: `<b>tokyo</b> comedy bar`,
+			  url: `https://www.tokyocomedybar.com/event/a1de0d0e-54b0-4edf-a816-84fb0a7617b2`,
+			  date: `12/05/2026`,
+			  time: `9:00pm (JST)`
+		  },
+		  {
+			  title: `<b>tokyo</b> comedy bar`,
+			  url: `https://www.tokyocomedybar.com/shows`,
+			  date: `12/04/2026`,
+			  time: `7:30pm (JST)`
+		  },
+		  {
+			  title: `<b>tokyo</b> comedy bar`,
 			  url: `https://fienta.com/last-train-comedy-english-208977`,
 			  date: `12/04/2026`,
 			  time: `9:00pm (JST)`
