@@ -84,7 +84,7 @@ export default {
           time: `8:00pm`
         },
 		  {
-          title: `hosting roast battle chicago at <b>zanies chicago</b>`,
+          title: `hosting roast battle at <b>zanies chicago</b>`,
           url: `https://www.etix.com/ticket/p/58773852/roast-battle-chicago-chicago-zanies-chicago?partner_id=100&_gl=1*k0vd1*_ga*MTU2MDE0NTg3OC4xNzg0NjY2MDA0*_ga_LQB756CETN*czE3OTc4ODMxNTYkbzEyJGcxJHQxNzk3ODgzMTYzJGo1MyRsMCRoMTQ3NDYwNzI3OQ..`,
           date: `01/21/2027`,
           time: `9:30pm`
