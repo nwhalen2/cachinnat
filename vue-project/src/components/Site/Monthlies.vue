@@ -34,7 +34,7 @@
         target="_blank">
           <img class="img-fluid" src="../../assets/images/WCGW_banner.webp" alt="the love below comedy show" />
         </a>
-        <div class="mt-2">what could go wrong? at laugh factory<br/>every second thursday</div>
+        <div class="mt-2">what could go wrong? at laugh factory<br/>(on hiatus until april)</div>
       </div>
     </div>
   </div>
