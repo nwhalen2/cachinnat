@@ -61,6 +61,26 @@ export default {
           time: `8:00pm`
         },
 		  {
+          title: `<b>comedy bar</b>`,
+          free: false,
+          url: `https://comedybar.com/chicago/comedy-shows/`,
+          date: `01/11/2027`,
+          time: `7:00pm`
+        },
+		  {
+          title: `<b>comedy idol</b> in madison, wi`,
+          free: false,
+          url: `https://www.eventbrite.com/e/comedy-idol-road-to-the-indie-comedy-championship-tickets-2006732626305`,
+          date: `01/02/2027`,
+          time: `8:00pm`
+        },
+		  {
+          title: `fresh faces at <b>laugh factory</b>`,
+          url: `https://www.laughfactory.com/clubs/chicago/shows/2003744801641`,
+          date: `12/22/2026`,
+          time: `7:30pm`
+        },
+		  {
           title: `the <b>love below</b> comedy show at <b>beermiscuous</b>`,
           extra: `<i>every third thursday!</i>`,
           free: true,
@@ -76,12 +96,6 @@ export default {
           date: `11/19/2026`,
           time: `8:00pm`
         },
-		  {
-			  title: `what could go wrong? at <b>laugh factory</b>`,
-			  url: `https://www.laughfactory.com/chicago/date/2027-01-07`,
-			  date: `01/07/2027`,
-			  time: `8:00pm`
-		  },
 		  {
 			  title: `<b>tokyo</b> comedy bar`,
 			  url: `https://www.tokyocomedybar.com/event/a1de0d0e-54b0-4edf-a816-84fb0a7617b2`,
