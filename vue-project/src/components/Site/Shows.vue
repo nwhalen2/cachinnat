@@ -50,8 +50,31 @@ export default {
           extra: `<i>every third thursday!</i>`,
           free: true,
           url: `https://www.instagram.com/thelovebelowcomedyshow/`,
+          date: `02/18/2027`,
+          time: `8:00pm`
+        },
+		  {
+          title: `comedy at <b>the levee</b>`,
+          extra: `4035 w fullerton ave`,
+          free: true,
+          date: `02/09/2027`,
+          time: `7:00pm`
+        },
+		  {
+          title: `the <b>love below</b> comedy show at <b>beermiscuous</b>`,
+          extra: `<i>every third thursday!</i>`,
+          free: true,
+          url: `https://www.instagram.com/thelovebelowcomedyshow/`,
           date: `01/21/2027`,
           time: `8:00pm`
+        },
+		{
+          title: `<b>take a shot</b> at my buddy's`,
+          extra: `judging`,
+          free: true,
+          url: `https://www.instagram.com/takeashotopenmic/`,
+          date: `01/24/2027`,
+          time: `9:00pm`
         },
 		  {
           title: `<b>crafted laughs</b><br/>in <b>lake geneva</b>, wi`,
@@ -59,6 +82,12 @@ export default {
           url: `https://www.instagram.com/crafted.laughs/`,
           date: `01/09/2027`,
           time: `8:00pm`
+        },
+		  {
+          title: `hosting roast battle chicago at <b>zanies chicago</b>`,
+          url: `https://www.etix.com/ticket/p/58773852/roast-battle-chicago-chicago-zanies-chicago?partner_id=100&_gl=1*k0vd1*_ga*MTU2MDE0NTg3OC4xNzg0NjY2MDA0*_ga_LQB756CETN*czE3OTc4ODMxNTYkbzEyJGcxJHQxNzk3ODgzMTYzJGo1MyRsMCRoMTQ3NDYwNzI3OQ..`,
+          date: `01/21/2027`,
+          time: `9:30pm`
         },
 		  {
           title: `<b>comedy bar</b>`,
