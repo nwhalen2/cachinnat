@@ -77,6 +77,12 @@ export default {
           time: `9:00pm`
         },
 		  {
+          title: `<b>wigs</b>at the lincoln lodge`,
+          url: `https://www.eventbrite.com/tickets-external?eid=2008066685512&wr_token=95410531ba1d4b76a6f212c8bb3627dc%3A470593425%3Atrue%3A1798489967.47%3A049406d4dadac9e6abf734e5684a2d75`,
+          date: `01/12/2027`,
+          time: `7:00pm`
+        },
+		  {
           title: `<b>crafted laughs</b><br/>in <b>lake geneva</b>, wi`,
           free: true,
           url: `https://www.instagram.com/crafted.laughs/`,
@@ -829,6 +835,12 @@ export default {
           title: `<b>an iliad</b> at burton place`,
           url: `https://www.instagram.com/iliad.comedy/`,
           date: `03/24/2026`,
+          time: `9:30pm`
+        },
+		  {
+          title: `<b>slumber party</b> at the lincoln lodge`,
+          url: `https://www.eventbrite.com/tickets-external?eid=1998225744994&wr_token=95410531ba1d4b76a6f212c8bb3627dc%3A470593425%3Atrue%3A1798489967.47%3A049406d4dadac9e6abf734e5684a2d75`,
+          date: `03/20/2026`,
           time: `9:30pm`
         },
 		  {
